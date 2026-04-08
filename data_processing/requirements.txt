@@ -1,4 +1,4 @@
-transformers==4.40.0
+transformers==5.0.0rc3
 datasets==2.15.0
 sentencepiece==0.2.0
 pyahocorasick==2.1.0
